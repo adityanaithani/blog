@@ -31,20 +31,15 @@ I spent literal months (not joking, i'm slow) struggling to settle on this websi
 
 That was until I was archiving my notes from college, and I came across a few that reminded me how much fun I used to have coming up with colour schemes for different topics or courses. Of course they always ended up ... less than neat, since I apparently cannot be trusted to both keep nice notes _and_ get down all the content I need to. The opportunity to take my time and make something that actually did a little bit of both was super fun. My deranged iPad scrawlings look slightly less deranged.
 
-![cell biology notes](../blog-assets/1-13.png "sorry for flashbanging you lol i went through a light paper phase in my final semester after using dark paper for every semester prior")
-_Class notes from Plant Cell Biology senior year_
+![cell biology notes](../blog-assets/1-13.png "Class notes from Plant Cell Biology senior year")
 
-![cell biology notes 2](../blog-assets/1-14.png "i'm honestly shocked i can read these - i swear my writing on paper is somewhat better, i still haven't figured out how to write well on the ipad")
-_More notes from that class, but a different unit - hence the theme change_
+![cell biology notes 2](../blog-assets/1-14.png "More notes from that class, but a different unit - hence the theme change")
 
-![algorithms notes](../blog-assets/1-5.png "are these notes useful? i honestly don't know. i think i read through them once before the final exam but they did help a lot to actually write")
-_A review page from Algorithm Design junior year_
+![algorithms notes](../blog-assets/1-5.png "A review page from Algorithm Design junior year")
 
-![leetcode solution](../blog-assets/1-3.png "i watched the neetcode video for this like five times and still didnt get it (i did eventually)")
-_My attempt at wrapping my head around this Leetcode problem_
+![leetcode solution](../blog-assets/1-3.png "My attempt at wrapping my head around this Leetcode problem")
 
-![addiction notes](../blog-assets/1-8.png "ANOTHER FLASHBANG im so sorry - i thought the nature of the content was insane + its objectively hilarious just how unreadable these scrawlings are (for context these are notes for a neuroscience paper i researched, wrote, and submitted in like ten hours? terrible experience 0/10 never do again)")
-_This is just here because the content is so absurd_
+![addiction notes](../blog-assets/1-8.png "This is just here because the content is so absurd")
 
 ...you get the picture.
 
