@@ -24,7 +24,7 @@ A few friends from San Francisco had separately but simultaneously reached out w
 
 I spent my first few days wandering the city, every now and then feeling the paralysis I'd encountered return. Noticing just seemed to bring it out more - I'd come up to a decision, realize it, then spiral on needing to know exactly what I personally wanted before taking *any* action. It showed up in buses missed while deciding how to get around, and skipped attractions while deciding whether to visit them - decisions delayed until my environment made them for me.
 
-<Collage caption=", lucasfilm hq, crissy field" images={[
+<Collage caption="jackson square park, lucasfilm hq, crissy field" images={[
 { src: "../blog-assets/3-2.jpeg", alt: "jackson square park" },
 { src: "../blog-assets/3-3.jpeg", alt: "lucasfilm headquarters" },
 { src: "../blog-assets/3-4.jpeg", alt: "crissy field" },
